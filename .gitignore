@@ -1,0 +1,16 @@
+# Build tools (reinstall with: npm install)
+node_modules/
+
+# Voice clip build cache: the game uses audio/packs/ instead.
+# (npm run build:audio remakes these if they are missing.)
+audio/voice/*.mp3
+
+# Listening-test clips (remake with: node tools/make-voice-test.mjs)
+tools/voice-test/clips.json
+
+# Old single-file version and local settings
+legacy/
+.claude/
+*.log
+.DS_Store
+Thumbs.db

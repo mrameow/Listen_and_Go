@@ -1,0 +1,19 @@
+{
+  "name": "listen-and-go",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Listen and Go! - a 3D listening game about transport (Form 2 English, CEFR A1-A2)",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build:audio": "node tools/build-audio.mjs && node tools/pack-audio.mjs",
+    "pack:audio": "node tools/pack-audio.mjs",
+    "vendor": "node tools/vendor.mjs"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "@fontsource/nunito": "^5.3.1",
+    "kokoro-js": "^1.2.1",
+    "three": "^0.170.0"
+  }
+}

@@ -1,0 +1,3277 @@
+{
+ "voice": "af_heart",
+ "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+ "generated": "2026-12-20T12:08:09.230Z",
+ "items": [
+  {
+   "id": "word-bicycle",
+   "text": "Bicycle.",
+   "speed": 1,
+   "file": "audio/voice/word-bicycle.mp3",
+   "duration": 0.81
+  },
+  {
+   "id": "word-bicycle-slow",
+   "text": "Bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-bicycle-slow.mp3",
+   "duration": 0.99
+  },
+  {
+   "id": "word-motorbike",
+   "text": "Motorbike.",
+   "speed": 1,
+   "file": "audio/voice/word-motorbike.mp3",
+   "duration": 0.84
+  },
+  {
+   "id": "word-motorbike-slow",
+   "text": "Motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-motorbike-slow.mp3",
+   "duration": 1.02
+  },
+  {
+   "id": "word-plane",
+   "text": "Plane.",
+   "speed": 1,
+   "file": "audio/voice/word-plane.mp3",
+   "duration": 0.66
+  },
+  {
+   "id": "word-plane-slow",
+   "text": "Plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-plane-slow.mp3",
+   "duration": 0.81
+  },
+  {
+   "id": "word-ship",
+   "text": "Ship.",
+   "speed": 1,
+   "file": "audio/voice/word-ship.mp3",
+   "duration": 0.64
+  },
+  {
+   "id": "word-ship-slow",
+   "text": "Ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-ship-slow.mp3",
+   "duration": 0.78
+  },
+  {
+   "id": "word-coach",
+   "text": "Coach.",
+   "speed": 1,
+   "file": "audio/voice/word-coach.mp3",
+   "duration": 0.67
+  },
+  {
+   "id": "word-coach-slow",
+   "text": "Coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-coach-slow.mp3",
+   "duration": 0.83
+  },
+  {
+   "id": "word-tram",
+   "text": "Tram.",
+   "speed": 1,
+   "file": "audio/voice/word-tram.mp3",
+   "duration": 0.65
+  },
+  {
+   "id": "word-tram-slow",
+   "text": "Tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-tram-slow.mp3",
+   "duration": 0.8
+  },
+  {
+   "id": "word-lorry",
+   "text": "Lorry.",
+   "speed": 1,
+   "file": "audio/voice/word-lorry.mp3",
+   "duration": 0.66
+  },
+  {
+   "id": "word-lorry-slow",
+   "text": "Lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-lorry-slow.mp3",
+   "duration": 0.81
+  },
+  {
+   "id": "word-helicopter",
+   "text": "Helicopter.",
+   "speed": 1,
+   "file": "audio/voice/word-helicopter.mp3",
+   "duration": 1.01
+  },
+  {
+   "id": "word-helicopter-slow",
+   "text": "Helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-helicopter-slow.mp3",
+   "duration": 1.23
+  },
+  {
+   "id": "word-ferry",
+   "text": "Ferry.",
+   "speed": 1,
+   "file": "audio/voice/word-ferry.mp3",
+   "duration": 0.67
+  },
+  {
+   "id": "word-ferry-slow",
+   "text": "Ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-ferry-slow.mp3",
+   "duration": 0.81
+  },
+  {
+   "id": "word-yacht",
+   "text": "Yacht.",
+   "speed": 1,
+   "file": "audio/voice/word-yacht.mp3",
+   "duration": 0.65
+  },
+  {
+   "id": "word-yacht-slow",
+   "text": "Yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/word-yacht-slow.mp3",
+   "duration": 0.8
+  },
+  {
+   "id": "q1",
+   "text": "Ali goes to school by bicycle. How does Ali go to school?",
+   "speed": 1,
+   "file": "audio/voice/q1.mp3",
+   "duration": 3.53
+  },
+  {
+   "id": "q1-slow",
+   "text": "Ali goes to school by bicycle. How does Ali go to school?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q1-slow.mp3",
+   "duration": 4.25
+  },
+  {
+   "id": "q2",
+   "text": "Mei Ling goes to the shops by motorbike with her father. How does Mei Ling go to the shops?",
+   "speed": 1,
+   "file": "audio/voice/q2.mp3",
+   "duration": 5.18
+  },
+  {
+   "id": "q2-slow",
+   "text": "Mei Ling goes to the shops by motorbike with her father. How does Mei Ling go to the shops?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q2-slow.mp3",
+   "duration": 6.24
+  },
+  {
+   "id": "q3",
+   "text": "Ravi visits his grandmother in Sabah. He goes by plane. How does Ravi go to Sabah?",
+   "speed": 1,
+   "file": "audio/voice/q3.mp3",
+   "duration": 5.22
+  },
+  {
+   "id": "q3-slow",
+   "text": "Ravi visits his grandmother in Sabah. He goes by plane. How does Ravi go to Sabah?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q3-slow.mp3",
+   "duration": 6.29
+  },
+  {
+   "id": "q4",
+   "text": "This transport carries large, heavy things from one place to another. What is it?",
+   "speed": 1,
+   "file": "audio/voice/q4.mp3",
+   "duration": 4.78
+  },
+  {
+   "id": "q4-slow",
+   "text": "This transport carries large, heavy things from one place to another. What is it?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q4-slow.mp3",
+   "duration": 5.75
+  },
+  {
+   "id": "q5",
+   "text": "This transport carries people by air in an emergency. What is it?",
+   "speed": 1,
+   "file": "audio/voice/q5.mp3",
+   "duration": 3.91
+  },
+  {
+   "id": "q5-slow",
+   "text": "This transport carries people by air in an emergency. What is it?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q5-slow.mp3",
+   "duration": 4.71
+  },
+  {
+   "id": "q6",
+   "text": "This transport carries people and cars on short journeys across the sea. What is it?",
+   "speed": 1,
+   "file": "audio/voice/q6.mp3",
+   "duration": 4.92
+  },
+  {
+   "id": "q6-slow",
+   "text": "This transport carries people and cars on short journeys across the sea. What is it?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q6-slow.mp3",
+   "duration": 5.91
+  },
+  {
+   "id": "q7",
+   "text": "This transport takes large groups of people on long journeys by road. What is it?",
+   "speed": 1,
+   "file": "audio/voice/q7.mp3",
+   "duration": 4.98
+  },
+  {
+   "id": "q7-slow",
+   "text": "This transport takes large groups of people on long journeys by road. What is it?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q7-slow.mp3",
+   "duration": 5.99
+  },
+  {
+   "id": "q8",
+   "text": "Siti's uncle sails around the islands on a small boat with a big white sail. What is it?",
+   "speed": 1,
+   "file": "audio/voice/q8.mp3",
+   "duration": 5.27
+  },
+  {
+   "id": "q8-slow",
+   "text": "Siti's uncle sails around the islands on a small boat with a big white sail. What is it?",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/q8-slow.mp3",
+   "duration": 6.35
+  },
+  {
+   "id": "l3-ali-school-bicycle",
+   "text": "Ali goes to school by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-bicycle.mp3",
+   "duration": 1.97
+  },
+  {
+   "id": "l3-ali-school-bicycle-slow",
+   "text": "Ali goes to school by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-bicycle-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-ali-school-motorbike",
+   "text": "Ali goes to school by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-motorbike.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-ali-school-motorbike-slow",
+   "text": "Ali goes to school by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-motorbike-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-ali-school-plane",
+   "text": "Ali goes to school by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-plane.mp3",
+   "duration": 1.78
+  },
+  {
+   "id": "l3-ali-school-plane-slow",
+   "text": "Ali goes to school by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-plane-slow.mp3",
+   "duration": 2.16
+  },
+  {
+   "id": "l3-ali-school-ship",
+   "text": "Ali goes to school by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-ship.mp3",
+   "duration": 1.69
+  },
+  {
+   "id": "l3-ali-school-ship-slow",
+   "text": "Ali goes to school by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-ship-slow.mp3",
+   "duration": 2.04
+  },
+  {
+   "id": "l3-ali-school-coach",
+   "text": "Ali goes to school by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-coach.mp3",
+   "duration": 1.83
+  },
+  {
+   "id": "l3-ali-school-coach-slow",
+   "text": "Ali goes to school by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-coach-slow.mp3",
+   "duration": 2.21
+  },
+  {
+   "id": "l3-ali-school-tram",
+   "text": "Ali goes to school by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-tram.mp3",
+   "duration": 1.77
+  },
+  {
+   "id": "l3-ali-school-tram-slow",
+   "text": "Ali goes to school by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-tram-slow.mp3",
+   "duration": 2.15
+  },
+  {
+   "id": "l3-ali-school-lorry",
+   "text": "Ali goes to school by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-lorry.mp3",
+   "duration": 1.75
+  },
+  {
+   "id": "l3-ali-school-lorry-slow",
+   "text": "Ali goes to school by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-lorry-slow.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-ali-school-helicopter",
+   "text": "Ali goes to school by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-helicopter.mp3",
+   "duration": 2.08
+  },
+  {
+   "id": "l3-ali-school-helicopter-slow",
+   "text": "Ali goes to school by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-helicopter-slow.mp3",
+   "duration": 2.52
+  },
+  {
+   "id": "l3-ali-school-ferry",
+   "text": "Ali goes to school by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-ferry.mp3",
+   "duration": 1.78
+  },
+  {
+   "id": "l3-ali-school-ferry-slow",
+   "text": "Ali goes to school by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-ferry-slow.mp3",
+   "duration": 2.16
+  },
+  {
+   "id": "l3-ali-school-yacht",
+   "text": "Ali goes to school by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-school-yacht.mp3",
+   "duration": 1.72
+  },
+  {
+   "id": "l3-ali-school-yacht-slow",
+   "text": "Ali goes to school by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-school-yacht-slow.mp3",
+   "duration": 2.09
+  },
+  {
+   "id": "l3-ali-the-beach-bicycle",
+   "text": "Ali goes to the beach by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-bicycle.mp3",
+   "duration": 2.02
+  },
+  {
+   "id": "l3-ali-the-beach-bicycle-slow",
+   "text": "Ali goes to the beach by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-bicycle-slow.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-ali-the-beach-motorbike",
+   "text": "Ali goes to the beach by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-motorbike.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-ali-the-beach-motorbike-slow",
+   "text": "Ali goes to the beach by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-motorbike-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-ali-the-beach-plane",
+   "text": "Ali goes to the beach by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-plane.mp3",
+   "duration": 1.83
+  },
+  {
+   "id": "l3-ali-the-beach-plane-slow",
+   "text": "Ali goes to the beach by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-plane-slow.mp3",
+   "duration": 2.22
+  },
+  {
+   "id": "l3-ali-the-beach-ship",
+   "text": "Ali goes to the beach by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-ship.mp3",
+   "duration": 1.74
+  },
+  {
+   "id": "l3-ali-the-beach-ship-slow",
+   "text": "Ali goes to the beach by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-ship-slow.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-ali-the-beach-coach",
+   "text": "Ali goes to the beach by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-coach.mp3",
+   "duration": 1.85
+  },
+  {
+   "id": "l3-ali-the-beach-coach-slow",
+   "text": "Ali goes to the beach by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-coach-slow.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-ali-the-beach-tram",
+   "text": "Ali goes to the beach by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-tram.mp3",
+   "duration": 1.84
+  },
+  {
+   "id": "l3-ali-the-beach-tram-slow",
+   "text": "Ali goes to the beach by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-tram-slow.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-ali-the-beach-lorry",
+   "text": "Ali goes to the beach by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-lorry.mp3",
+   "duration": 1.82
+  },
+  {
+   "id": "l3-ali-the-beach-lorry-slow",
+   "text": "Ali goes to the beach by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-lorry-slow.mp3",
+   "duration": 2.21
+  },
+  {
+   "id": "l3-ali-the-beach-helicopter",
+   "text": "Ali goes to the beach by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-helicopter.mp3",
+   "duration": 2.13
+  },
+  {
+   "id": "l3-ali-the-beach-helicopter-slow",
+   "text": "Ali goes to the beach by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-helicopter-slow.mp3",
+   "duration": 2.58
+  },
+  {
+   "id": "l3-ali-the-beach-ferry",
+   "text": "Ali goes to the beach by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-ferry.mp3",
+   "duration": 1.86
+  },
+  {
+   "id": "l3-ali-the-beach-ferry-slow",
+   "text": "Ali goes to the beach by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-ferry-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-ali-the-beach-yacht",
+   "text": "Ali goes to the beach by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-beach-yacht.mp3",
+   "duration": 1.81
+  },
+  {
+   "id": "l3-ali-the-beach-yacht-slow",
+   "text": "Ali goes to the beach by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-beach-yacht-slow.mp3",
+   "duration": 2.19
+  },
+  {
+   "id": "l3-ali-the-shops-bicycle",
+   "text": "Ali goes to the shops by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-bicycle.mp3",
+   "duration": 2.09
+  },
+  {
+   "id": "l3-ali-the-shops-bicycle-slow",
+   "text": "Ali goes to the shops by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-bicycle-slow.mp3",
+   "duration": 2.52
+  },
+  {
+   "id": "l3-ali-the-shops-motorbike",
+   "text": "Ali goes to the shops by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-motorbike.mp3",
+   "duration": 2.07
+  },
+  {
+   "id": "l3-ali-the-shops-motorbike-slow",
+   "text": "Ali goes to the shops by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-motorbike-slow.mp3",
+   "duration": 2.49
+  },
+  {
+   "id": "l3-ali-the-shops-plane",
+   "text": "Ali goes to the shops by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-plane.mp3",
+   "duration": 1.96
+  },
+  {
+   "id": "l3-ali-the-shops-plane-slow",
+   "text": "Ali goes to the shops by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-plane-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-ali-the-shops-ship",
+   "text": "Ali goes to the shops by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-ship.mp3",
+   "duration": 1.86
+  },
+  {
+   "id": "l3-ali-the-shops-ship-slow",
+   "text": "Ali goes to the shops by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-ship-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-ali-the-shops-coach",
+   "text": "Ali goes to the shops by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-coach.mp3",
+   "duration": 1.96
+  },
+  {
+   "id": "l3-ali-the-shops-coach-slow",
+   "text": "Ali goes to the shops by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-coach-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-ali-the-shops-tram",
+   "text": "Ali goes to the shops by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-tram.mp3",
+   "duration": 1.97
+  },
+  {
+   "id": "l3-ali-the-shops-tram-slow",
+   "text": "Ali goes to the shops by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-tram-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-ali-the-shops-lorry",
+   "text": "Ali goes to the shops by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-lorry.mp3",
+   "duration": 1.94
+  },
+  {
+   "id": "l3-ali-the-shops-lorry-slow",
+   "text": "Ali goes to the shops by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-lorry-slow.mp3",
+   "duration": 2.36
+  },
+  {
+   "id": "l3-ali-the-shops-helicopter",
+   "text": "Ali goes to the shops by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-helicopter.mp3",
+   "duration": 2.18
+  },
+  {
+   "id": "l3-ali-the-shops-helicopter-slow",
+   "text": "Ali goes to the shops by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-helicopter-slow.mp3",
+   "duration": 2.64
+  },
+  {
+   "id": "l3-ali-the-shops-ferry",
+   "text": "Ali goes to the shops by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-ferry.mp3",
+   "duration": 1.93
+  },
+  {
+   "id": "l3-ali-the-shops-ferry-slow",
+   "text": "Ali goes to the shops by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-ferry-slow.mp3",
+   "duration": 2.33
+  },
+  {
+   "id": "l3-ali-the-shops-yacht",
+   "text": "Ali goes to the shops by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-shops-yacht.mp3",
+   "duration": 1.91
+  },
+  {
+   "id": "l3-ali-the-shops-yacht-slow",
+   "text": "Ali goes to the shops by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-shops-yacht-slow.mp3",
+   "duration": 2.31
+  },
+  {
+   "id": "l3-ali-the-island-bicycle",
+   "text": "Ali goes to the island by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-bicycle.mp3",
+   "duration": 2.14
+  },
+  {
+   "id": "l3-ali-the-island-bicycle-slow",
+   "text": "Ali goes to the island by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-bicycle-slow.mp3",
+   "duration": 2.6
+  },
+  {
+   "id": "l3-ali-the-island-motorbike",
+   "text": "Ali goes to the island by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-motorbike.mp3",
+   "duration": 2.18
+  },
+  {
+   "id": "l3-ali-the-island-motorbike-slow",
+   "text": "Ali goes to the island by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-motorbike-slow.mp3",
+   "duration": 2.64
+  },
+  {
+   "id": "l3-ali-the-island-plane",
+   "text": "Ali goes to the island by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-plane.mp3",
+   "duration": 1.94
+  },
+  {
+   "id": "l3-ali-the-island-plane-slow",
+   "text": "Ali goes to the island by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-plane-slow.mp3",
+   "duration": 2.34
+  },
+  {
+   "id": "l3-ali-the-island-ship",
+   "text": "Ali goes to the island by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-ship.mp3",
+   "duration": 1.86
+  },
+  {
+   "id": "l3-ali-the-island-ship-slow",
+   "text": "Ali goes to the island by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-ship-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-ali-the-island-coach",
+   "text": "Ali goes to the island by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-coach.mp3",
+   "duration": 1.95
+  },
+  {
+   "id": "l3-ali-the-island-coach-slow",
+   "text": "Ali goes to the island by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-coach-slow.mp3",
+   "duration": 2.36
+  },
+  {
+   "id": "l3-ali-the-island-tram",
+   "text": "Ali goes to the island by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-tram.mp3",
+   "duration": 1.94
+  },
+  {
+   "id": "l3-ali-the-island-tram-slow",
+   "text": "Ali goes to the island by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-tram-slow.mp3",
+   "duration": 2.34
+  },
+  {
+   "id": "l3-ali-the-island-lorry",
+   "text": "Ali goes to the island by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-lorry.mp3",
+   "duration": 1.89
+  },
+  {
+   "id": "l3-ali-the-island-lorry-slow",
+   "text": "Ali goes to the island by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-lorry-slow.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-ali-the-island-helicopter",
+   "text": "Ali goes to the island by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-helicopter.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-ali-the-island-helicopter-slow",
+   "text": "Ali goes to the island by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-helicopter-slow.mp3",
+   "duration": 2.78
+  },
+  {
+   "id": "l3-ali-the-island-ferry",
+   "text": "Ali goes to the island by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-ferry.mp3",
+   "duration": 1.97
+  },
+  {
+   "id": "l3-ali-the-island-ferry-slow",
+   "text": "Ali goes to the island by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-ferry-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-ali-the-island-yacht",
+   "text": "Ali goes to the island by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-the-island-yacht.mp3",
+   "duration": 1.91
+  },
+  {
+   "id": "l3-ali-the-island-yacht-slow",
+   "text": "Ali goes to the island by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-the-island-yacht-slow.mp3",
+   "duration": 2.31
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-bicycle",
+   "text": "Ali goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-bicycle.mp3",
+   "duration": 2.28
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-bicycle-slow",
+   "text": "Ali goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-bicycle-slow.mp3",
+   "duration": 2.75
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-motorbike",
+   "text": "Ali goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-motorbike.mp3",
+   "duration": 2.31
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-motorbike-slow",
+   "text": "Ali goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-motorbike-slow.mp3",
+   "duration": 2.79
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-plane",
+   "text": "Ali goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-plane.mp3",
+   "duration": 2.09
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-plane-slow",
+   "text": "Ali goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-plane-slow.mp3",
+   "duration": 2.52
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-ship",
+   "text": "Ali goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-ship.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-ship-slow",
+   "text": "Ali goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-ship-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-coach",
+   "text": "Ali goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-coach.mp3",
+   "duration": 2.13
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-coach-slow",
+   "text": "Ali goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-coach-slow.mp3",
+   "duration": 2.57
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-tram",
+   "text": "Ali goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-tram.mp3",
+   "duration": 2.11
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-tram-slow",
+   "text": "Ali goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-tram-slow.mp3",
+   "duration": 2.55
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-lorry",
+   "text": "Ali goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-lorry.mp3",
+   "duration": 2.09
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-lorry-slow",
+   "text": "Ali goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-lorry-slow.mp3",
+   "duration": 2.54
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-helicopter",
+   "text": "Ali goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-helicopter.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-helicopter-slow",
+   "text": "Ali goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-helicopter-slow.mp3",
+   "duration": 2.94
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-ferry",
+   "text": "Ali goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-ferry.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-ferry-slow",
+   "text": "Ali goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-ferry-slow.mp3",
+   "duration": 2.57
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-yacht",
+   "text": "Ali goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ali-kuala-lumpur-yacht.mp3",
+   "duration": 2.11
+  },
+  {
+   "id": "l3-ali-kuala-lumpur-yacht-slow",
+   "text": "Ali goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ali-kuala-lumpur-yacht-slow.mp3",
+   "duration": 2.55
+  },
+  {
+   "id": "l3-mei-ling-school-bicycle",
+   "text": "Mei Ling goes to school by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-bicycle.mp3",
+   "duration": 2.09
+  },
+  {
+   "id": "l3-mei-ling-school-bicycle-slow",
+   "text": "Mei Ling goes to school by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-bicycle-slow.mp3",
+   "duration": 2.52
+  },
+  {
+   "id": "l3-mei-ling-school-motorbike",
+   "text": "Mei Ling goes to school by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-motorbike.mp3",
+   "duration": 2.08
+  },
+  {
+   "id": "l3-mei-ling-school-motorbike-slow",
+   "text": "Mei Ling goes to school by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-motorbike-slow.mp3",
+   "duration": 2.52
+  },
+  {
+   "id": "l3-mei-ling-school-plane",
+   "text": "Mei Ling goes to school by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-plane.mp3",
+   "duration": 1.89
+  },
+  {
+   "id": "l3-mei-ling-school-plane-slow",
+   "text": "Mei Ling goes to school by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-plane-slow.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-mei-ling-school-ship",
+   "text": "Mei Ling goes to school by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-ship.mp3",
+   "duration": 1.75
+  },
+  {
+   "id": "l3-mei-ling-school-ship-slow",
+   "text": "Mei Ling goes to school by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-ship-slow.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-mei-ling-school-coach",
+   "text": "Mei Ling goes to school by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-coach.mp3",
+   "duration": 1.91
+  },
+  {
+   "id": "l3-mei-ling-school-coach-slow",
+   "text": "Mei Ling goes to school by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-coach-slow.mp3",
+   "duration": 2.31
+  },
+  {
+   "id": "l3-mei-ling-school-tram",
+   "text": "Mei Ling goes to school by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-tram.mp3",
+   "duration": 1.9
+  },
+  {
+   "id": "l3-mei-ling-school-tram-slow",
+   "text": "Mei Ling goes to school by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-tram-slow.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-mei-ling-school-lorry",
+   "text": "Mei Ling goes to school by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-lorry.mp3",
+   "duration": 1.85
+  },
+  {
+   "id": "l3-mei-ling-school-lorry-slow",
+   "text": "Mei Ling goes to school by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-lorry-slow.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-mei-ling-school-helicopter",
+   "text": "Mei Ling goes to school by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-helicopter.mp3",
+   "duration": 2.18
+  },
+  {
+   "id": "l3-mei-ling-school-helicopter-slow",
+   "text": "Mei Ling goes to school by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-helicopter-slow.mp3",
+   "duration": 2.63
+  },
+  {
+   "id": "l3-mei-ling-school-ferry",
+   "text": "Mei Ling goes to school by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-ferry.mp3",
+   "duration": 1.86
+  },
+  {
+   "id": "l3-mei-ling-school-ferry-slow",
+   "text": "Mei Ling goes to school by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-ferry-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-mei-ling-school-yacht",
+   "text": "Mei Ling goes to school by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-school-yacht.mp3",
+   "duration": 1.82
+  },
+  {
+   "id": "l3-mei-ling-school-yacht-slow",
+   "text": "Mei Ling goes to school by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-school-yacht-slow.mp3",
+   "duration": 2.21
+  },
+  {
+   "id": "l3-mei-ling-the-beach-bicycle",
+   "text": "Mei Ling goes to the beach by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-bicycle.mp3",
+   "duration": 2.18
+  },
+  {
+   "id": "l3-mei-ling-the-beach-bicycle-slow",
+   "text": "Mei Ling goes to the beach by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-bicycle-slow.mp3",
+   "duration": 2.63
+  },
+  {
+   "id": "l3-mei-ling-the-beach-motorbike",
+   "text": "Mei Ling goes to the beach by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-motorbike.mp3",
+   "duration": 2.15
+  },
+  {
+   "id": "l3-mei-ling-the-beach-motorbike-slow",
+   "text": "Mei Ling goes to the beach by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-motorbike-slow.mp3",
+   "duration": 2.6
+  },
+  {
+   "id": "l3-mei-ling-the-beach-plane",
+   "text": "Mei Ling goes to the beach by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-plane.mp3",
+   "duration": 1.97
+  },
+  {
+   "id": "l3-mei-ling-the-beach-plane-slow",
+   "text": "Mei Ling goes to the beach by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-plane-slow.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-mei-ling-the-beach-ship",
+   "text": "Mei Ling goes to the beach by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-ship.mp3",
+   "duration": 1.9
+  },
+  {
+   "id": "l3-mei-ling-the-beach-ship-slow",
+   "text": "Mei Ling goes to the beach by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-ship-slow.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-mei-ling-the-beach-coach",
+   "text": "Mei Ling goes to the beach by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-coach.mp3",
+   "duration": 2.01
+  },
+  {
+   "id": "l3-mei-ling-the-beach-coach-slow",
+   "text": "Mei Ling goes to the beach by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-coach-slow.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-mei-ling-the-beach-tram",
+   "text": "Mei Ling goes to the beach by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-tram.mp3",
+   "duration": 1.95
+  },
+  {
+   "id": "l3-mei-ling-the-beach-tram-slow",
+   "text": "Mei Ling goes to the beach by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-tram-slow.mp3",
+   "duration": 2.36
+  },
+  {
+   "id": "l3-mei-ling-the-beach-lorry",
+   "text": "Mei Ling goes to the beach by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-lorry.mp3",
+   "duration": 1.96
+  },
+  {
+   "id": "l3-mei-ling-the-beach-lorry-slow",
+   "text": "Mei Ling goes to the beach by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-lorry-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-mei-ling-the-beach-helicopter",
+   "text": "Mei Ling goes to the beach by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-helicopter.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-mei-ling-the-beach-helicopter-slow",
+   "text": "Mei Ling goes to the beach by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-helicopter-slow.mp3",
+   "duration": 2.78
+  },
+  {
+   "id": "l3-mei-ling-the-beach-ferry",
+   "text": "Mei Ling goes to the beach by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-ferry.mp3",
+   "duration": 1.98
+  },
+  {
+   "id": "l3-mei-ling-the-beach-ferry-slow",
+   "text": "Mei Ling goes to the beach by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-ferry-slow.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-mei-ling-the-beach-yacht",
+   "text": "Mei Ling goes to the beach by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-beach-yacht.mp3",
+   "duration": 1.92
+  },
+  {
+   "id": "l3-mei-ling-the-beach-yacht-slow",
+   "text": "Mei Ling goes to the beach by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-beach-yacht-slow.mp3",
+   "duration": 2.33
+  },
+  {
+   "id": "l3-mei-ling-the-shops-bicycle",
+   "text": "Mei Ling goes to the shops by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-bicycle.mp3",
+   "duration": 2.29
+  },
+  {
+   "id": "l3-mei-ling-the-shops-bicycle-slow",
+   "text": "Mei Ling goes to the shops by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-bicycle-slow.mp3",
+   "duration": 2.76
+  },
+  {
+   "id": "l3-mei-ling-the-shops-motorbike",
+   "text": "Mei Ling goes to the shops by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-motorbike.mp3",
+   "duration": 2.28
+  },
+  {
+   "id": "l3-mei-ling-the-shops-motorbike-slow",
+   "text": "Mei Ling goes to the shops by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-motorbike-slow.mp3",
+   "duration": 2.75
+  },
+  {
+   "id": "l3-mei-ling-the-shops-plane",
+   "text": "Mei Ling goes to the shops by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-plane.mp3",
+   "duration": 2.03
+  },
+  {
+   "id": "l3-mei-ling-the-shops-plane-slow",
+   "text": "Mei Ling goes to the shops by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-plane-slow.mp3",
+   "duration": 2.44
+  },
+  {
+   "id": "l3-mei-ling-the-shops-ship",
+   "text": "Mei Ling goes to the shops by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-ship.mp3",
+   "duration": 1.97
+  },
+  {
+   "id": "l3-mei-ling-the-shops-ship-slow",
+   "text": "Mei Ling goes to the shops by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-ship-slow.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-mei-ling-the-shops-coach",
+   "text": "Mei Ling goes to the shops by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-coach.mp3",
+   "duration": 2.05
+  },
+  {
+   "id": "l3-mei-ling-the-shops-coach-slow",
+   "text": "Mei Ling goes to the shops by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-coach-slow.mp3",
+   "duration": 2.48
+  },
+  {
+   "id": "l3-mei-ling-the-shops-tram",
+   "text": "Mei Ling goes to the shops by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-tram.mp3",
+   "duration": 2.08
+  },
+  {
+   "id": "l3-mei-ling-the-shops-tram-slow",
+   "text": "Mei Ling goes to the shops by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-tram-slow.mp3",
+   "duration": 2.51
+  },
+  {
+   "id": "l3-mei-ling-the-shops-lorry",
+   "text": "Mei Ling goes to the shops by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-lorry.mp3",
+   "duration": 2.05
+  },
+  {
+   "id": "l3-mei-ling-the-shops-lorry-slow",
+   "text": "Mei Ling goes to the shops by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-lorry-slow.mp3",
+   "duration": 2.48
+  },
+  {
+   "id": "l3-mei-ling-the-shops-helicopter",
+   "text": "Mei Ling goes to the shops by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-helicopter.mp3",
+   "duration": 2.35
+  },
+  {
+   "id": "l3-mei-ling-the-shops-helicopter-slow",
+   "text": "Mei Ling goes to the shops by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-helicopter-slow.mp3",
+   "duration": 2.84
+  },
+  {
+   "id": "l3-mei-ling-the-shops-ferry",
+   "text": "Mei Ling goes to the shops by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-ferry.mp3",
+   "duration": 2.03
+  },
+  {
+   "id": "l3-mei-ling-the-shops-ferry-slow",
+   "text": "Mei Ling goes to the shops by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-ferry-slow.mp3",
+   "duration": 2.44
+  },
+  {
+   "id": "l3-mei-ling-the-shops-yacht",
+   "text": "Mei Ling goes to the shops by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-shops-yacht.mp3",
+   "duration": 2.03
+  },
+  {
+   "id": "l3-mei-ling-the-shops-yacht-slow",
+   "text": "Mei Ling goes to the shops by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-shops-yacht-slow.mp3",
+   "duration": 2.44
+  },
+  {
+   "id": "l3-mei-ling-the-island-bicycle",
+   "text": "Mei Ling goes to the island by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-bicycle.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-mei-ling-the-island-bicycle-slow",
+   "text": "Mei Ling goes to the island by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-bicycle-slow.mp3",
+   "duration": 2.78
+  },
+  {
+   "id": "l3-mei-ling-the-island-motorbike",
+   "text": "Mei Ling goes to the island by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-motorbike.mp3",
+   "duration": 2.33
+  },
+  {
+   "id": "l3-mei-ling-the-island-motorbike-slow",
+   "text": "Mei Ling goes to the island by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-motorbike-slow.mp3",
+   "duration": 2.81
+  },
+  {
+   "id": "l3-mei-ling-the-island-plane",
+   "text": "Mei Ling goes to the island by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-plane.mp3",
+   "duration": 2.06
+  },
+  {
+   "id": "l3-mei-ling-the-island-plane-slow",
+   "text": "Mei Ling goes to the island by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-plane-slow.mp3",
+   "duration": 2.49
+  },
+  {
+   "id": "l3-mei-ling-the-island-ship",
+   "text": "Mei Ling goes to the island by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-ship.mp3",
+   "duration": 1.97
+  },
+  {
+   "id": "l3-mei-ling-the-island-ship-slow",
+   "text": "Mei Ling goes to the island by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-ship-slow.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-mei-ling-the-island-coach",
+   "text": "Mei Ling goes to the island by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-coach.mp3",
+   "duration": 2.14
+  },
+  {
+   "id": "l3-mei-ling-the-island-coach-slow",
+   "text": "Mei Ling goes to the island by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-coach-slow.mp3",
+   "duration": 2.58
+  },
+  {
+   "id": "l3-mei-ling-the-island-tram",
+   "text": "Mei Ling goes to the island by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-tram.mp3",
+   "duration": 2.06
+  },
+  {
+   "id": "l3-mei-ling-the-island-tram-slow",
+   "text": "Mei Ling goes to the island by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-tram-slow.mp3",
+   "duration": 2.49
+  },
+  {
+   "id": "l3-mei-ling-the-island-lorry",
+   "text": "Mei Ling goes to the island by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-lorry.mp3",
+   "duration": 2.05
+  },
+  {
+   "id": "l3-mei-ling-the-island-lorry-slow",
+   "text": "Mei Ling goes to the island by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-lorry-slow.mp3",
+   "duration": 2.48
+  },
+  {
+   "id": "l3-mei-ling-the-island-helicopter",
+   "text": "Mei Ling goes to the island by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-helicopter.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-mei-ling-the-island-helicopter-slow",
+   "text": "Mei Ling goes to the island by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-helicopter-slow.mp3",
+   "duration": 2.94
+  },
+  {
+   "id": "l3-mei-ling-the-island-ferry",
+   "text": "Mei Ling goes to the island by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-ferry.mp3",
+   "duration": 2.08
+  },
+  {
+   "id": "l3-mei-ling-the-island-ferry-slow",
+   "text": "Mei Ling goes to the island by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-ferry-slow.mp3",
+   "duration": 2.51
+  },
+  {
+   "id": "l3-mei-ling-the-island-yacht",
+   "text": "Mei Ling goes to the island by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-the-island-yacht.mp3",
+   "duration": 2.07
+  },
+  {
+   "id": "l3-mei-ling-the-island-yacht-slow",
+   "text": "Mei Ling goes to the island by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-the-island-yacht-slow.mp3",
+   "duration": 2.49
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-bicycle",
+   "text": "Mei Ling goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-bicycle.mp3",
+   "duration": 2.4
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-bicycle-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-bicycle-slow.mp3",
+   "duration": 2.9
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-motorbike",
+   "text": "Mei Ling goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-motorbike.mp3",
+   "duration": 2.41
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-motorbike-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-motorbike-slow.mp3",
+   "duration": 2.91
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-plane",
+   "text": "Mei Ling goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-plane.mp3",
+   "duration": 2.23
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-plane-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-plane-slow.mp3",
+   "duration": 2.7
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-ship",
+   "text": "Mei Ling goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-ship.mp3",
+   "duration": 2.16
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-ship-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-ship-slow.mp3",
+   "duration": 2.61
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-coach",
+   "text": "Mei Ling goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-coach.mp3",
+   "duration": 2.28
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-coach-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-coach-slow.mp3",
+   "duration": 2.76
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-tram",
+   "text": "Mei Ling goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-tram.mp3",
+   "duration": 2.26
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-tram-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-tram-slow.mp3",
+   "duration": 2.73
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-lorry",
+   "text": "Mei Ling goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-lorry.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-lorry-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-lorry-slow.mp3",
+   "duration": 2.72
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-helicopter",
+   "text": "Mei Ling goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-helicopter.mp3",
+   "duration": 2.52
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-helicopter-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-helicopter-slow.mp3",
+   "duration": 3.03
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-ferry",
+   "text": "Mei Ling goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-ferry.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-ferry-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-ferry-slow.mp3",
+   "duration": 2.72
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-yacht",
+   "text": "Mei Ling goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-yacht.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-mei-ling-kuala-lumpur-yacht-slow",
+   "text": "Mei Ling goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-mei-ling-kuala-lumpur-yacht-slow.mp3",
+   "duration": 2.7
+  },
+  {
+   "id": "l3-ravi-school-bicycle",
+   "text": "Ravi goes to school by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-bicycle.mp3",
+   "duration": 1.99
+  },
+  {
+   "id": "l3-ravi-school-bicycle-slow",
+   "text": "Ravi goes to school by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-bicycle-slow.mp3",
+   "duration": 2.4
+  },
+  {
+   "id": "l3-ravi-school-motorbike",
+   "text": "Ravi goes to school by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-motorbike.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-ravi-school-motorbike-slow",
+   "text": "Ravi goes to school by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-motorbike-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-ravi-school-plane",
+   "text": "Ravi goes to school by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-plane.mp3",
+   "duration": 1.79
+  },
+  {
+   "id": "l3-ravi-school-plane-slow",
+   "text": "Ravi goes to school by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-plane-slow.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-ravi-school-ship",
+   "text": "Ravi goes to school by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-ship.mp3",
+   "duration": 1.7
+  },
+  {
+   "id": "l3-ravi-school-ship-slow",
+   "text": "Ravi goes to school by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-ship-slow.mp3",
+   "duration": 2.06
+  },
+  {
+   "id": "l3-ravi-school-coach",
+   "text": "Ravi goes to school by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-coach.mp3",
+   "duration": 1.8
+  },
+  {
+   "id": "l3-ravi-school-coach-slow",
+   "text": "Ravi goes to school by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-coach-slow.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-ravi-school-tram",
+   "text": "Ravi goes to school by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-tram.mp3",
+   "duration": 1.8
+  },
+  {
+   "id": "l3-ravi-school-tram-slow",
+   "text": "Ravi goes to school by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-tram-slow.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-ravi-school-lorry",
+   "text": "Ravi goes to school by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-lorry.mp3",
+   "duration": 1.77
+  },
+  {
+   "id": "l3-ravi-school-lorry-slow",
+   "text": "Ravi goes to school by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-lorry-slow.mp3",
+   "duration": 2.15
+  },
+  {
+   "id": "l3-ravi-school-helicopter",
+   "text": "Ravi goes to school by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-helicopter.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-ravi-school-helicopter-slow",
+   "text": "Ravi goes to school by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-helicopter-slow.mp3",
+   "duration": 2.55
+  },
+  {
+   "id": "l3-ravi-school-ferry",
+   "text": "Ravi goes to school by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-ferry.mp3",
+   "duration": 1.79
+  },
+  {
+   "id": "l3-ravi-school-ferry-slow",
+   "text": "Ravi goes to school by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-ferry-slow.mp3",
+   "duration": 2.16
+  },
+  {
+   "id": "l3-ravi-school-yacht",
+   "text": "Ravi goes to school by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-school-yacht.mp3",
+   "duration": 1.73
+  },
+  {
+   "id": "l3-ravi-school-yacht-slow",
+   "text": "Ravi goes to school by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-school-yacht-slow.mp3",
+   "duration": 2.09
+  },
+  {
+   "id": "l3-ravi-the-beach-bicycle",
+   "text": "Ravi goes to the beach by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-bicycle.mp3",
+   "duration": 2.04
+  },
+  {
+   "id": "l3-ravi-the-beach-bicycle-slow",
+   "text": "Ravi goes to the beach by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-bicycle-slow.mp3",
+   "duration": 2.48
+  },
+  {
+   "id": "l3-ravi-the-beach-motorbike",
+   "text": "Ravi goes to the beach by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-motorbike.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-ravi-the-beach-motorbike-slow",
+   "text": "Ravi goes to the beach by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-motorbike-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-ravi-the-beach-plane",
+   "text": "Ravi goes to the beach by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-plane.mp3",
+   "duration": 1.87
+  },
+  {
+   "id": "l3-ravi-the-beach-plane-slow",
+   "text": "Ravi goes to the beach by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-plane-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-ravi-the-beach-ship",
+   "text": "Ravi goes to the beach by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-ship.mp3",
+   "duration": 1.77
+  },
+  {
+   "id": "l3-ravi-the-beach-ship-slow",
+   "text": "Ravi goes to the beach by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-ship-slow.mp3",
+   "duration": 2.15
+  },
+  {
+   "id": "l3-ravi-the-beach-coach",
+   "text": "Ravi goes to the beach by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-coach.mp3",
+   "duration": 1.86
+  },
+  {
+   "id": "l3-ravi-the-beach-coach-slow",
+   "text": "Ravi goes to the beach by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-coach-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-ravi-the-beach-tram",
+   "text": "Ravi goes to the beach by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-tram.mp3",
+   "duration": 1.85
+  },
+  {
+   "id": "l3-ravi-the-beach-tram-slow",
+   "text": "Ravi goes to the beach by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-tram-slow.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-ravi-the-beach-lorry",
+   "text": "Ravi goes to the beach by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-lorry.mp3",
+   "duration": 1.84
+  },
+  {
+   "id": "l3-ravi-the-beach-lorry-slow",
+   "text": "Ravi goes to the beach by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-lorry-slow.mp3",
+   "duration": 2.22
+  },
+  {
+   "id": "l3-ravi-the-beach-helicopter",
+   "text": "Ravi goes to the beach by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-helicopter.mp3",
+   "duration": 2.13
+  },
+  {
+   "id": "l3-ravi-the-beach-helicopter-slow",
+   "text": "Ravi goes to the beach by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-helicopter-slow.mp3",
+   "duration": 2.58
+  },
+  {
+   "id": "l3-ravi-the-beach-ferry",
+   "text": "Ravi goes to the beach by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-ferry.mp3",
+   "duration": 1.86
+  },
+  {
+   "id": "l3-ravi-the-beach-ferry-slow",
+   "text": "Ravi goes to the beach by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-ferry-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-ravi-the-beach-yacht",
+   "text": "Ravi goes to the beach by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-beach-yacht.mp3",
+   "duration": 1.83
+  },
+  {
+   "id": "l3-ravi-the-beach-yacht-slow",
+   "text": "Ravi goes to the beach by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-beach-yacht-slow.mp3",
+   "duration": 2.21
+  },
+  {
+   "id": "l3-ravi-the-shops-bicycle",
+   "text": "Ravi goes to the shops by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-bicycle.mp3",
+   "duration": 2.15
+  },
+  {
+   "id": "l3-ravi-the-shops-bicycle-slow",
+   "text": "Ravi goes to the shops by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-bicycle-slow.mp3",
+   "duration": 2.6
+  },
+  {
+   "id": "l3-ravi-the-shops-motorbike",
+   "text": "Ravi goes to the shops by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-motorbike.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-ravi-the-shops-motorbike-slow",
+   "text": "Ravi goes to the shops by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-motorbike-slow.mp3",
+   "duration": 2.57
+  },
+  {
+   "id": "l3-ravi-the-shops-plane",
+   "text": "Ravi goes to the shops by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-plane.mp3",
+   "duration": 1.97
+  },
+  {
+   "id": "l3-ravi-the-shops-plane-slow",
+   "text": "Ravi goes to the shops by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-plane-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-ravi-the-shops-ship",
+   "text": "Ravi goes to the shops by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-ship.mp3",
+   "duration": 1.87
+  },
+  {
+   "id": "l3-ravi-the-shops-ship-slow",
+   "text": "Ravi goes to the shops by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-ship-slow.mp3",
+   "duration": 2.27
+  },
+  {
+   "id": "l3-ravi-the-shops-coach",
+   "text": "Ravi goes to the shops by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-coach.mp3",
+   "duration": 1.92
+  },
+  {
+   "id": "l3-ravi-the-shops-coach-slow",
+   "text": "Ravi goes to the shops by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-coach-slow.mp3",
+   "duration": 2.33
+  },
+  {
+   "id": "l3-ravi-the-shops-tram",
+   "text": "Ravi goes to the shops by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-tram.mp3",
+   "duration": 1.95
+  },
+  {
+   "id": "l3-ravi-the-shops-tram-slow",
+   "text": "Ravi goes to the shops by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-tram-slow.mp3",
+   "duration": 2.36
+  },
+  {
+   "id": "l3-ravi-the-shops-lorry",
+   "text": "Ravi goes to the shops by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-lorry.mp3",
+   "duration": 1.92
+  },
+  {
+   "id": "l3-ravi-the-shops-lorry-slow",
+   "text": "Ravi goes to the shops by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-lorry-slow.mp3",
+   "duration": 2.33
+  },
+  {
+   "id": "l3-ravi-the-shops-helicopter",
+   "text": "Ravi goes to the shops by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-helicopter.mp3",
+   "duration": 2.19
+  },
+  {
+   "id": "l3-ravi-the-shops-helicopter-slow",
+   "text": "Ravi goes to the shops by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-helicopter-slow.mp3",
+   "duration": 2.64
+  },
+  {
+   "id": "l3-ravi-the-shops-ferry",
+   "text": "Ravi goes to the shops by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-ferry.mp3",
+   "duration": 1.98
+  },
+  {
+   "id": "l3-ravi-the-shops-ferry-slow",
+   "text": "Ravi goes to the shops by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-ferry-slow.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-ravi-the-shops-yacht",
+   "text": "Ravi goes to the shops by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-shops-yacht.mp3",
+   "duration": 1.92
+  },
+  {
+   "id": "l3-ravi-the-shops-yacht-slow",
+   "text": "Ravi goes to the shops by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-shops-yacht-slow.mp3",
+   "duration": 2.31
+  },
+  {
+   "id": "l3-ravi-the-island-bicycle",
+   "text": "Ravi goes to the island by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-bicycle.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-ravi-the-island-bicycle-slow",
+   "text": "Ravi goes to the island by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-bicycle-slow.mp3",
+   "duration": 2.63
+  },
+  {
+   "id": "l3-ravi-the-island-motorbike",
+   "text": "Ravi goes to the island by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-motorbike.mp3",
+   "duration": 2.2
+  },
+  {
+   "id": "l3-ravi-the-island-motorbike-slow",
+   "text": "Ravi goes to the island by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-motorbike-slow.mp3",
+   "duration": 2.66
+  },
+  {
+   "id": "l3-ravi-the-island-plane",
+   "text": "Ravi goes to the island by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-plane.mp3",
+   "duration": 1.93
+  },
+  {
+   "id": "l3-ravi-the-island-plane-slow",
+   "text": "Ravi goes to the island by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-plane-slow.mp3",
+   "duration": 2.34
+  },
+  {
+   "id": "l3-ravi-the-island-ship",
+   "text": "Ravi goes to the island by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-ship.mp3",
+   "duration": 1.84
+  },
+  {
+   "id": "l3-ravi-the-island-ship-slow",
+   "text": "Ravi goes to the island by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-ship-slow.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-ravi-the-island-coach",
+   "text": "Ravi goes to the island by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-coach.mp3",
+   "duration": 1.93
+  },
+  {
+   "id": "l3-ravi-the-island-coach-slow",
+   "text": "Ravi goes to the island by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-coach-slow.mp3",
+   "duration": 2.33
+  },
+  {
+   "id": "l3-ravi-the-island-tram",
+   "text": "Ravi goes to the island by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-tram.mp3",
+   "duration": 1.92
+  },
+  {
+   "id": "l3-ravi-the-island-tram-slow",
+   "text": "Ravi goes to the island by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-tram-slow.mp3",
+   "duration": 2.31
+  },
+  {
+   "id": "l3-ravi-the-island-lorry",
+   "text": "Ravi goes to the island by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-lorry.mp3",
+   "duration": 1.89
+  },
+  {
+   "id": "l3-ravi-the-island-lorry-slow",
+   "text": "Ravi goes to the island by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-lorry-slow.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-ravi-the-island-helicopter",
+   "text": "Ravi goes to the island by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-helicopter.mp3",
+   "duration": 2.29
+  },
+  {
+   "id": "l3-ravi-the-island-helicopter-slow",
+   "text": "Ravi goes to the island by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-helicopter-slow.mp3",
+   "duration": 2.76
+  },
+  {
+   "id": "l3-ravi-the-island-ferry",
+   "text": "Ravi goes to the island by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-ferry.mp3",
+   "duration": 1.94
+  },
+  {
+   "id": "l3-ravi-the-island-ferry-slow",
+   "text": "Ravi goes to the island by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-ferry-slow.mp3",
+   "duration": 2.36
+  },
+  {
+   "id": "l3-ravi-the-island-yacht",
+   "text": "Ravi goes to the island by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-the-island-yacht.mp3",
+   "duration": 1.91
+  },
+  {
+   "id": "l3-ravi-the-island-yacht-slow",
+   "text": "Ravi goes to the island by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-the-island-yacht-slow.mp3",
+   "duration": 2.31
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-bicycle",
+   "text": "Ravi goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-bicycle.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-bicycle-slow",
+   "text": "Ravi goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-bicycle-slow.mp3",
+   "duration": 2.78
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-motorbike",
+   "text": "Ravi goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-motorbike.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-motorbike-slow",
+   "text": "Ravi goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-motorbike-slow.mp3",
+   "duration": 2.88
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-plane",
+   "text": "Ravi goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-plane.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-plane-slow",
+   "text": "Ravi goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-plane-slow.mp3",
+   "duration": 2.57
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-ship",
+   "text": "Ravi goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-ship.mp3",
+   "duration": 2.05
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-ship-slow",
+   "text": "Ravi goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-ship-slow.mp3",
+   "duration": 2.48
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-coach",
+   "text": "Ravi goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-coach.mp3",
+   "duration": 2.15
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-coach-slow",
+   "text": "Ravi goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-coach-slow.mp3",
+   "duration": 2.6
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-tram",
+   "text": "Ravi goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-tram.mp3",
+   "duration": 2.14
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-tram-slow",
+   "text": "Ravi goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-tram-slow.mp3",
+   "duration": 2.58
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-lorry",
+   "text": "Ravi goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-lorry.mp3",
+   "duration": 2.09
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-lorry-slow",
+   "text": "Ravi goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-lorry-slow.mp3",
+   "duration": 2.54
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-helicopter",
+   "text": "Ravi goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-helicopter.mp3",
+   "duration": 2.46
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-helicopter-slow",
+   "text": "Ravi goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-helicopter-slow.mp3",
+   "duration": 2.97
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-ferry",
+   "text": "Ravi goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-ferry.mp3",
+   "duration": 2.14
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-ferry-slow",
+   "text": "Ravi goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-ferry-slow.mp3",
+   "duration": 2.6
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-yacht",
+   "text": "Ravi goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-yacht.mp3",
+   "duration": 2.13
+  },
+  {
+   "id": "l3-ravi-kuala-lumpur-yacht-slow",
+   "text": "Ravi goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-ravi-kuala-lumpur-yacht-slow.mp3",
+   "duration": 2.58
+  },
+  {
+   "id": "l3-siti-school-bicycle",
+   "text": "Siti goes to school by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-bicycle.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-siti-school-bicycle-slow",
+   "text": "Siti goes to school by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-bicycle-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-siti-school-motorbike",
+   "text": "Siti goes to school by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-motorbike.mp3",
+   "duration": 1.98
+  },
+  {
+   "id": "l3-siti-school-motorbike-slow",
+   "text": "Siti goes to school by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-motorbike-slow.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-siti-school-plane",
+   "text": "Siti goes to school by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-plane.mp3",
+   "duration": 1.84
+  },
+  {
+   "id": "l3-siti-school-plane-slow",
+   "text": "Siti goes to school by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-plane-slow.mp3",
+   "duration": 2.22
+  },
+  {
+   "id": "l3-siti-school-ship",
+   "text": "Siti goes to school by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-ship.mp3",
+   "duration": 1.69
+  },
+  {
+   "id": "l3-siti-school-ship-slow",
+   "text": "Siti goes to school by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-ship-slow.mp3",
+   "duration": 2.04
+  },
+  {
+   "id": "l3-siti-school-coach",
+   "text": "Siti goes to school by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-coach.mp3",
+   "duration": 1.81
+  },
+  {
+   "id": "l3-siti-school-coach-slow",
+   "text": "Siti goes to school by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-coach-slow.mp3",
+   "duration": 2.19
+  },
+  {
+   "id": "l3-siti-school-tram",
+   "text": "Siti goes to school by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-tram.mp3",
+   "duration": 1.82
+  },
+  {
+   "id": "l3-siti-school-tram-slow",
+   "text": "Siti goes to school by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-tram-slow.mp3",
+   "duration": 2.21
+  },
+  {
+   "id": "l3-siti-school-lorry",
+   "text": "Siti goes to school by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-lorry.mp3",
+   "duration": 1.8
+  },
+  {
+   "id": "l3-siti-school-lorry-slow",
+   "text": "Siti goes to school by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-lorry-slow.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-siti-school-helicopter",
+   "text": "Siti goes to school by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-helicopter.mp3",
+   "duration": 2.11
+  },
+  {
+   "id": "l3-siti-school-helicopter-slow",
+   "text": "Siti goes to school by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-helicopter-slow.mp3",
+   "duration": 2.55
+  },
+  {
+   "id": "l3-siti-school-ferry",
+   "text": "Siti goes to school by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-ferry.mp3",
+   "duration": 1.84
+  },
+  {
+   "id": "l3-siti-school-ferry-slow",
+   "text": "Siti goes to school by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-ferry-slow.mp3",
+   "duration": 2.22
+  },
+  {
+   "id": "l3-siti-school-yacht",
+   "text": "Siti goes to school by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-school-yacht.mp3",
+   "duration": 1.75
+  },
+  {
+   "id": "l3-siti-school-yacht-slow",
+   "text": "Siti goes to school by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-school-yacht-slow.mp3",
+   "duration": 2.12
+  },
+  {
+   "id": "l3-siti-the-beach-bicycle",
+   "text": "Siti goes to the beach by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-bicycle.mp3",
+   "duration": 2.07
+  },
+  {
+   "id": "l3-siti-the-beach-bicycle-slow",
+   "text": "Siti goes to the beach by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-bicycle-slow.mp3",
+   "duration": 2.51
+  },
+  {
+   "id": "l3-siti-the-beach-motorbike",
+   "text": "Siti goes to the beach by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-motorbike.mp3",
+   "duration": 2.11
+  },
+  {
+   "id": "l3-siti-the-beach-motorbike-slow",
+   "text": "Siti goes to the beach by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-motorbike-slow.mp3",
+   "duration": 2.55
+  },
+  {
+   "id": "l3-siti-the-beach-plane",
+   "text": "Siti goes to the beach by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-plane.mp3",
+   "duration": 1.9
+  },
+  {
+   "id": "l3-siti-the-beach-plane-slow",
+   "text": "Siti goes to the beach by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-plane-slow.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-siti-the-beach-ship",
+   "text": "Siti goes to the beach by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-ship.mp3",
+   "duration": 1.82
+  },
+  {
+   "id": "l3-siti-the-beach-ship-slow",
+   "text": "Siti goes to the beach by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-ship-slow.mp3",
+   "duration": 2.21
+  },
+  {
+   "id": "l3-siti-the-beach-coach",
+   "text": "Siti goes to the beach by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-coach.mp3",
+   "duration": 1.89
+  },
+  {
+   "id": "l3-siti-the-beach-coach-slow",
+   "text": "Siti goes to the beach by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-coach-slow.mp3",
+   "duration": 2.28
+  },
+  {
+   "id": "l3-siti-the-beach-tram",
+   "text": "Siti goes to the beach by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-tram.mp3",
+   "duration": 1.89
+  },
+  {
+   "id": "l3-siti-the-beach-tram-slow",
+   "text": "Siti goes to the beach by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-tram-slow.mp3",
+   "duration": 2.3
+  },
+  {
+   "id": "l3-siti-the-beach-lorry",
+   "text": "Siti goes to the beach by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-lorry.mp3",
+   "duration": 1.88
+  },
+  {
+   "id": "l3-siti-the-beach-lorry-slow",
+   "text": "Siti goes to the beach by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-lorry-slow.mp3",
+   "duration": 2.27
+  },
+  {
+   "id": "l3-siti-the-beach-helicopter",
+   "text": "Siti goes to the beach by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-helicopter.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-siti-the-beach-helicopter-slow",
+   "text": "Siti goes to the beach by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-helicopter-slow.mp3",
+   "duration": 2.63
+  },
+  {
+   "id": "l3-siti-the-beach-ferry",
+   "text": "Siti goes to the beach by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-ferry.mp3",
+   "duration": 1.92
+  },
+  {
+   "id": "l3-siti-the-beach-ferry-slow",
+   "text": "Siti goes to the beach by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-ferry-slow.mp3",
+   "duration": 2.33
+  },
+  {
+   "id": "l3-siti-the-beach-yacht",
+   "text": "Siti goes to the beach by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-beach-yacht.mp3",
+   "duration": 1.86
+  },
+  {
+   "id": "l3-siti-the-beach-yacht-slow",
+   "text": "Siti goes to the beach by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-beach-yacht-slow.mp3",
+   "duration": 2.25
+  },
+  {
+   "id": "l3-siti-the-shops-bicycle",
+   "text": "Siti goes to the shops by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-bicycle.mp3",
+   "duration": 2.15
+  },
+  {
+   "id": "l3-siti-the-shops-bicycle-slow",
+   "text": "Siti goes to the shops by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-bicycle-slow.mp3",
+   "duration": 2.6
+  },
+  {
+   "id": "l3-siti-the-shops-motorbike",
+   "text": "Siti goes to the shops by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-motorbike.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-siti-the-shops-motorbike-slow",
+   "text": "Siti goes to the shops by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-motorbike-slow.mp3",
+   "duration": 2.63
+  },
+  {
+   "id": "l3-siti-the-shops-plane",
+   "text": "Siti goes to the shops by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-plane.mp3",
+   "duration": 2.02
+  },
+  {
+   "id": "l3-siti-the-shops-plane-slow",
+   "text": "Siti goes to the shops by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-plane-slow.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-siti-the-shops-ship",
+   "text": "Siti goes to the shops by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-ship.mp3",
+   "duration": 1.89
+  },
+  {
+   "id": "l3-siti-the-shops-ship-slow",
+   "text": "Siti goes to the shops by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-ship-slow.mp3",
+   "duration": 2.28
+  },
+  {
+   "id": "l3-siti-the-shops-coach",
+   "text": "Siti goes to the shops by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-coach.mp3",
+   "duration": 1.99
+  },
+  {
+   "id": "l3-siti-the-shops-coach-slow",
+   "text": "Siti goes to the shops by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-coach-slow.mp3",
+   "duration": 2.4
+  },
+  {
+   "id": "l3-siti-the-shops-tram",
+   "text": "Siti goes to the shops by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-tram.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-siti-the-shops-tram-slow",
+   "text": "Siti goes to the shops by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-tram-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-siti-the-shops-lorry",
+   "text": "Siti goes to the shops by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-lorry.mp3",
+   "duration": 1.98
+  },
+  {
+   "id": "l3-siti-the-shops-lorry-slow",
+   "text": "Siti goes to the shops by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-lorry-slow.mp3",
+   "duration": 2.38
+  },
+  {
+   "id": "l3-siti-the-shops-helicopter",
+   "text": "Siti goes to the shops by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-helicopter.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-siti-the-shops-helicopter-slow",
+   "text": "Siti goes to the shops by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-helicopter-slow.mp3",
+   "duration": 2.7
+  },
+  {
+   "id": "l3-siti-the-shops-ferry",
+   "text": "Siti goes to the shops by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-ferry.mp3",
+   "duration": 2.02
+  },
+  {
+   "id": "l3-siti-the-shops-ferry-slow",
+   "text": "Siti goes to the shops by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-ferry-slow.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-siti-the-shops-yacht",
+   "text": "Siti goes to the shops by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-shops-yacht.mp3",
+   "duration": 1.89
+  },
+  {
+   "id": "l3-siti-the-shops-yacht-slow",
+   "text": "Siti goes to the shops by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-shops-yacht-slow.mp3",
+   "duration": 2.28
+  },
+  {
+   "id": "l3-siti-the-island-bicycle",
+   "text": "Siti goes to the island by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-bicycle.mp3",
+   "duration": 2.2
+  },
+  {
+   "id": "l3-siti-the-island-bicycle-slow",
+   "text": "Siti goes to the island by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-bicycle-slow.mp3",
+   "duration": 2.66
+  },
+  {
+   "id": "l3-siti-the-island-motorbike",
+   "text": "Siti goes to the island by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-motorbike.mp3",
+   "duration": 2.26
+  },
+  {
+   "id": "l3-siti-the-island-motorbike-slow",
+   "text": "Siti goes to the island by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-motorbike-slow.mp3",
+   "duration": 2.73
+  },
+  {
+   "id": "l3-siti-the-island-plane",
+   "text": "Siti goes to the island by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-plane.mp3",
+   "duration": 2.02
+  },
+  {
+   "id": "l3-siti-the-island-plane-slow",
+   "text": "Siti goes to the island by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-plane-slow.mp3",
+   "duration": 2.44
+  },
+  {
+   "id": "l3-siti-the-island-ship",
+   "text": "Siti goes to the island by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-ship.mp3",
+   "duration": 1.85
+  },
+  {
+   "id": "l3-siti-the-island-ship-slow",
+   "text": "Siti goes to the island by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-ship-slow.mp3",
+   "duration": 2.24
+  },
+  {
+   "id": "l3-siti-the-island-coach",
+   "text": "Siti goes to the island by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-coach.mp3",
+   "duration": 2
+  },
+  {
+   "id": "l3-siti-the-island-coach-slow",
+   "text": "Siti goes to the island by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-coach-slow.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-siti-the-island-tram",
+   "text": "Siti goes to the island by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-tram.mp3",
+   "duration": 2.01
+  },
+  {
+   "id": "l3-siti-the-island-tram-slow",
+   "text": "Siti goes to the island by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-tram-slow.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-siti-the-island-lorry",
+   "text": "Siti goes to the island by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-lorry.mp3",
+   "duration": 1.94
+  },
+  {
+   "id": "l3-siti-the-island-lorry-slow",
+   "text": "Siti goes to the island by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-lorry-slow.mp3",
+   "duration": 2.34
+  },
+  {
+   "id": "l3-siti-the-island-helicopter",
+   "text": "Siti goes to the island by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-helicopter.mp3",
+   "duration": 2.35
+  },
+  {
+   "id": "l3-siti-the-island-helicopter-slow",
+   "text": "Siti goes to the island by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-helicopter-slow.mp3",
+   "duration": 2.84
+  },
+  {
+   "id": "l3-siti-the-island-ferry",
+   "text": "Siti goes to the island by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-ferry.mp3",
+   "duration": 2.01
+  },
+  {
+   "id": "l3-siti-the-island-ferry-slow",
+   "text": "Siti goes to the island by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-ferry-slow.mp3",
+   "duration": 2.43
+  },
+  {
+   "id": "l3-siti-the-island-yacht",
+   "text": "Siti goes to the island by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-the-island-yacht.mp3",
+   "duration": 1.96
+  },
+  {
+   "id": "l3-siti-the-island-yacht-slow",
+   "text": "Siti goes to the island by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-the-island-yacht-slow.mp3",
+   "duration": 2.37
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-bicycle",
+   "text": "Siti goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-bicycle.mp3",
+   "duration": 2.42
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-bicycle-slow",
+   "text": "Siti goes to Kuala Lumpur by bicycle.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-bicycle-slow.mp3",
+   "duration": 2.93
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-motorbike",
+   "text": "Siti goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-motorbike.mp3",
+   "duration": 2.46
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-motorbike-slow",
+   "text": "Siti goes to Kuala Lumpur by motorbike.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-motorbike-slow.mp3",
+   "duration": 2.97
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-plane",
+   "text": "Siti goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-plane.mp3",
+   "duration": 2.17
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-plane-slow",
+   "text": "Siti goes to Kuala Lumpur by plane.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-plane-slow.mp3",
+   "duration": 2.63
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-ship",
+   "text": "Siti goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-ship.mp3",
+   "duration": 2.13
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-ship-slow",
+   "text": "Siti goes to Kuala Lumpur by ship.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-ship-slow.mp3",
+   "duration": 2.58
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-coach",
+   "text": "Siti goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-coach.mp3",
+   "duration": 2.21
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-coach-slow",
+   "text": "Siti goes to Kuala Lumpur by coach.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-coach-slow.mp3",
+   "duration": 2.67
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-tram",
+   "text": "Siti goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-tram.mp3",
+   "duration": 2.22
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-tram-slow",
+   "text": "Siti goes to Kuala Lumpur by tram.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-tram-slow.mp3",
+   "duration": 2.69
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-lorry",
+   "text": "Siti goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-lorry.mp3",
+   "duration": 2.2
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-lorry-slow",
+   "text": "Siti goes to Kuala Lumpur by lorry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-lorry-slow.mp3",
+   "duration": 2.66
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-helicopter",
+   "text": "Siti goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-helicopter.mp3",
+   "duration": 2.53
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-helicopter-slow",
+   "text": "Siti goes to Kuala Lumpur by helicopter.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-helicopter-slow.mp3",
+   "duration": 3.05
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-ferry",
+   "text": "Siti goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-ferry.mp3",
+   "duration": 2.22
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-ferry-slow",
+   "text": "Siti goes to Kuala Lumpur by ferry.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-ferry-slow.mp3",
+   "duration": 2.69
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-yacht",
+   "text": "Siti goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "file": "audio/voice/l3-siti-kuala-lumpur-yacht.mp3",
+   "duration": 2.2
+  },
+  {
+   "id": "l3-siti-kuala-lumpur-yacht-slow",
+   "text": "Siti goes to Kuala Lumpur by yacht.",
+   "speed": 1,
+   "stretch": 1.2,
+   "file": "audio/voice/l3-siti-kuala-lumpur-yacht-slow.mp3",
+   "duration": 2.66
+  }
+ ]
+}

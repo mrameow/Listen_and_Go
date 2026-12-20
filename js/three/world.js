@@ -7,6 +7,7 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { buildVehicle, animateVehicle } from './vehicles.js';
 import { WORDS } from '../content.js';
 
@@ -369,6 +370,52 @@ export class World {
     const h = (p.group.userData.height || 2) * p.group.scale.y;
     return p.base.pos.clone().add(new V3(0, h + 0.9, 0));
   }
+  /* ---------------- free roam (drag / pinch to fly around) ---------------- */
+  setFree(on) {
+    if (on && !this.controls) {
+      const c = this.controls = new OrbitControls(this.camera, this.renderer.domElement);
+      c.target.copy(this.camLook);
+      Object.assign(c, {
+        enableDamping: true, dampingFactor: 0.08, rotateSpeed: 0.6, zoomSpeed: 0.9, panSpeed: 0.9,
+        minDistance: 10, maxDistance: 100, minPolarAngle: 0.15, maxPolarAngle: 1.36, screenSpacePanning: false
+      });
+      c.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+      c.mouseButtons = { LEFT: THREE.MOUSE.ROTATE, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.PAN };
+    } else if (!on && this.controls) {
+      this.controls.dispose(); this.controls = null;
+      this.renderer.domElement.style.touchAction = '';
+    }
+  }
+  // Buttons: zoom in/out (factor < 1 = closer), or go back to the starting view.
+  freeZoom(f) {
+    const c = this.controls; if (!c) return;
+    const off = this.camera.position.clone().sub(c.target);
+    const d = THREE.MathUtils.clamp(off.length() * f, c.minDistance, c.maxDistance);
+    this.freeGoal = { pos: c.target.clone().add(off.setLength(d)), look: c.target.clone() };
+  }
+  freeReset(pos, look) { if (this.controls) this.freeGoal = { pos: pos.clone(), look: look.clone() }; }
+
+  // Tap any vehicle: parked ones and moving ones. Returns { key, anchor() } or null.
+  pickAny(clientX, clientY) {
+    const ndc = new THREE.Vector2(clientX / innerWidth * 2 - 1, -(clientY / innerHeight) * 2 + 1);
+    this.raycaster.setFromCamera(ndc, this.camera);
+    const list = [];
+    this.parked.forEach((p, k) => { if (p.group.visible) list.push({ key: k, g: p.group, hop: () => this.hop(k), anchor: () => this.parkedAnchor(k) }); });
+    this.actors.forEach(a => { if (a.scale > 0.5) list.push({ key: a.key, g: a.g, hop: () => { a.hop = 0; }, anchor: () => a.g.position.clone().add(new V3(0, (a.g.userData.height || 2) + 0.9, 0)) }); });
+    const hits = this.raycaster.intersectObjects(list.map(i => i.g), true);
+    if (hits.length) {
+      let o = hits[0].object; while (o && !list.some(i => i.g === o)) o = o.parent;
+      const it = list.find(i => i.g === o); if (it) return it;
+    }
+    let best = null, bd = 56 * 56;     // generous tap area for small or far vehicles
+    for (const it of list) {
+      const s = this.project(it.g.position.clone().add(new V3(0, (it.g.userData.height || 1) / 2, 0)));
+      if (!s.front) continue;
+      const d = (s.x - clientX) ** 2 + (s.y - clientY) ** 2; if (d < bd) { bd = d; best = it; }
+    }
+    return best;
+  }
+
   pick(clientX, clientY) {
     if (!this.parked.size) return null;
     const ndc = new THREE.Vector2(clientX / innerWidth * 2 - 1, -(clientY / innerHeight) * 2 + 1);
@@ -406,6 +453,43 @@ export class World {
     this.actors.push({ g, key, where: w.where, path, u, dir, v: base * speed / path.len, left: laps, fade: 0, scale: 0 });
   }
 
+  /* ---------------- Free roam fleet: one of each vehicle, always moving ---------------- */
+  // Fixed routes so nothing drives through anything else.
+  setFleet(on) {
+    const clear = () => { this.actors.forEach(a => this.scene.remove(a.g)); this.actors = []; };
+    if (!on) { if (this.fleet) { clear(); this.fleet = false; } return; }
+    if (this.fleet) return;
+    clear(); this.ambient = false; this.fleet = true;
+    const wrap = u => ((u % 1) + 1) % 1, TAU = Math.PI * 2;
+    const road = lane => ({ len: this.roadLen, at: u => this.roadPoint(u, lane).p });
+    const ring = (rx, rz, y = SEA_Y) => ({ len: Math.PI * (rx + rz), at: u => new V3(Math.cos(wrap(u) * TAU) * rx, y, Math.sin(wrap(u) * TAU) * rz) });
+    const sky = (rx, rz, y) => ({ len: Math.PI * (rx + rz), at: u => new V3(Math.cos(wrap(u) * TAU) * rx, y + Math.sin(wrap(u) * TAU * 2) * 0.8, Math.sin(wrap(u) * TAU) * rz) });
+    // the tram goes back and forth on its rails (slowing down at each end)
+    const rails = { len: 76, at: u => new V3(-19 + 38 * (0.5 - 0.5 * Math.cos(wrap(u) * TAU)), 0, 1) };
+    const plan = {
+      bicycle:    { path: road(0.95), u: 0.10, dir: 1, speed: 2.6 },
+      motorbike:  { path: road(-0.95), u: 0.05, dir: -1, speed: 5 },
+      coach:      { path: road(-0.95), u: 0.38, dir: -1, speed: 5 },
+      lorry:      { path: road(-0.95), u: 0.72, dir: -1, speed: 5 },
+      tram:       { path: rails, u: 0.25, dir: 1, speed: 4.5, yaw: 0 },
+      yacht:      { path: ring(40, 34), u: 0.30, dir: 1, speed: 3.2 },
+      ferry:      { path: ring(47, 39), u: 0.65, dir: 1, speed: 3.8 },
+      ship:       { path: ring(55, 46), u: 0.95, dir: 1, speed: 4.2 },
+      helicopter: { path: sky(26, 20, 10), u: 0.5, dir: -1, speed: 6 },
+      plane:      { path: sky(62, 46, 17), u: 0.1, dir: 1, speed: 10 }
+    };
+    for (const w of WORDS) {
+      const r = plan[w.key]; if (!r) continue;
+      const g = buildVehicle(w.key); this.scene.add(g);
+      this.actors.push({ g, key: w.key, where: w.where, path: r.path, u: r.u, dir: r.dir, v: r.speed / r.path.len,
+        left: Infinity, fade: 0, scale: 0, yaw: r.yaw });
+    }
+  }
+  fleetAnchor(key) {
+    const a = this.actors.find(x => x.key === key); if (!a) return null;
+    return a.g.position.clone().add(new V3(0, (a.g.userData.height || 2) + 0.9, 0));
+  }
+
   /* ---------------- Captain's bus on the level map ---------------- */
   showBus(on, stopIndex = 0) {
     if (!this.bus) { this.bus = { g: buildVehicle('coach'), t: this.stopT[stopIndex], target: null }; this.scene.add(this.bus.g); }
@@ -432,6 +516,7 @@ export class World {
       title: { orbit: { r: 82, h: 21, look: new V3(0, 7, 0), speed: 0.04 } },
       map: { pos: new V3(0, 66, 56), look: new V3(0, 0, -2.5) },
       learn: { pos: new V3(0, 78, 58), look: new V3(0, 0, 9) },
+      roam: { pos: new V3(0, 46, 60), look: new V3(0, 0, 6) },
       quiz: { pos: new V3(-30, 14, 52), look: new V3(-8, 1, 16) },
       pair: { pos: new V3(34, 18, 46), look: new V3(10, 1, 14) },
       results: { pos: new V3(-14, 30, 62), look: new V3(-4, 0, 12) }
@@ -458,6 +543,22 @@ export class World {
   update(dt) {
     this.t += dt;
     this.seaUniforms.uTime.value = this.t;
+    if (this.controls) {            // free roam: the player drives the camera
+      const c = this.controls;
+      if (this.freeGoal) {
+        const k = 1 - Math.exp(-dt * 4);
+        this.camera.position.lerp(this.freeGoal.pos, k); c.target.lerp(this.freeGoal.look, k);
+        if (this.camera.position.distanceTo(this.freeGoal.pos) < 0.2) this.freeGoal = null;
+      }
+      c.update();
+      // keep the view over the island
+      const tg = c.target, r = Math.hypot(tg.x, tg.z), R = 34;
+      if (r > R) { const f = R / r, dx = tg.x * (f - 1), dz = tg.z * (f - 1); tg.x += dx; tg.z += dz; this.camera.position.x += dx; this.camera.position.z += dz; }
+      tg.y = THREE.MathUtils.clamp(tg.y, 0, 8);
+      if (this.camera.position.y < 2) this.camera.position.y = 2;
+      this.camPos.copy(this.camera.position); this.camLook.copy(tg);
+      this.shot = { pos: this.camPos.clone(), look: this.camLook.clone(), orbit: null, a: 0.6 };
+    } else {
     // camera glide
     const sh = this.shot;
     if (sh.orbit) {
@@ -471,6 +572,7 @@ export class World {
     // a gentle "breathing" drift makes still shots feel alive
     this.camera.position.x += Math.sin(this.t * 0.25) * 0.4; this.camera.position.y += Math.sin(this.t * 0.32) * 0.25;
     this.camera.lookAt(this.camLook);
+    }
     this.sky.position.copy(this.camera.position);
 
     for (const c of this.clouds) { c.position.x += c.userData.v * dt; if (c.position.x > 130) c.position.x = -130; }
@@ -508,8 +610,9 @@ export class World {
       const p = a.path.at(a.u), q = a.path.at(a.u + 0.004 * a.dir);
       a.g.position.copy(p);
       if (a.where === 'sea') a.g.position.y += Math.sin(this.t * 1.6 + a.u * 40) * 0.08;
-      a.g.rotation.set(0, Math.atan2(-(q.z - p.z), q.x - p.x), a.where === 'air' && a.key === 'plane' ? -0.12 * a.dir : 0);
+      a.g.rotation.set(0, a.yaw != null ? a.yaw : Math.atan2(-(q.z - p.z), q.x - p.x), a.where === 'air' && a.key === 'plane' ? -0.12 * a.dir : 0);
       a.g.scale.setScalar(a.scale);
+      if (a.hop != null) { a.hop += dt; a.g.position.y += Math.max(0, Math.sin(Math.min(1, a.hop / 0.5) * Math.PI)) * 1.2; if (a.hop > 0.5) a.hop = null; }
       animateVehicle(a.g, dt, 1.6);
     }
     this.actors = this.actors.filter(a => { if (a.left < 0 && a.scale <= 0) { this.scene.remove(a.g); return false; } return true; });

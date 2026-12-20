@@ -1,6 +1,6 @@
 /* Service worker: makes the game installable and playable offline.
    Change VERSION whenever you update the game, so phones get the new files. */
-const VERSION = 'lag-v2.2.0';
+const VERSION = 'lag-v2.3.0';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/main.js', 'js/content.js', 'js/state.js', 'js/fx.js', 'js/pwa.js',
@@ -11,6 +11,7 @@ const SHELL = [
   'vendor/three/addons/geometries/RoundedBoxGeometry.js',
   'vendor/three/addons/environments/RoomEnvironment.js',
   'vendor/three/addons/utils/BufferGeometryUtils.js',
+  'vendor/three/addons/controls/OrbitControls.js',
   'fonts/nunito-600.woff2', 'fonts/nunito-700.woff2', 'fonts/nunito-800.woff2', 'fonts/nunito-900.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png',
   'audio/packs/index.json'

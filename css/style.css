@@ -291,3 +291,7 @@ svg { display: block; }
 #captainBox.top-r #think { left: 8%; right: auto; }
 .vmini img { height: 66%; width: auto; max-width: 92%; object-fit: contain; }
 .vmini .lbl { font-size: 18px; height: 22px; line-height: 22px; }
+/* Free roam */
+.hint-pill { position: absolute; padding: 10px 20px; border-radius: 999px; background: rgba(28, 38, 56, .62); color: #fff;
+  font-size: 19px; font-weight: 800; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); pointer-events: none; white-space: nowrap; }
+.vlabel.pop { font-size: 24px; padding: 8px 18px; animation: popIn .35s var(--spring) both; z-index: 2; }

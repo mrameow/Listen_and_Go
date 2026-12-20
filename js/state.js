@@ -8,7 +8,8 @@ export function freshState() {
     heard: [], l1Done: false, l1Stars: 0,
     l2Done: false, l2Score: 0, l2Stars: 0, l2Best: 0, l2BestStars: 0, l2Tries: 0, l2Answers: [],
     l3Done: false, l3: null, l3Names: ['', ''],
-    muted: false, lastStop: 0
+    muted: false, lastStop: 0,
+    roamFound: []          // Free roam: vehicles the player has tapped
   };
 }
 

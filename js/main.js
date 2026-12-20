@@ -31,11 +31,21 @@ addEventListener('resize', resize);
 resize();
 
 // Taps on the 3D world (used in Level 1 to tap parked vehicles).
-$('scene').addEventListener('pointerdown', e => pick(e.clientX, e.clientY));
+// A tap (not a drag) on the 3D world picks a vehicle. Dragging moves the camera in Free roam.
+let down = null;
+$('scene').addEventListener('pointerdown', e => { if (e.isPrimary) down = { x: e.clientX, y: e.clientY, t: performance.now() }; });
+$('scene').addEventListener('pointerup', e => {
+  if (!down || !e.isPrimary) return;
+  const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y), quick = performance.now() - down.t < 600;
+  down = null;
+  if (moved < 12 && quick) pick(e.clientX, e.clientY);
+});
 document.addEventListener('visibilitychange', () => { if (document.hidden) Voice.stop(); });
 document.addEventListener('contextmenu', e => e.preventDefault());
 
 initScreens({ world, captain });
+// Testing aid on this computer only (not on the live site).
+if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) window.__game = { world, captain };
 show('title');
 
 let last = performance.now();

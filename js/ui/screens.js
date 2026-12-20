@@ -3,7 +3,8 @@
    Each screen builds its own UI inside #ui and tells the 3D world which
    camera shot to use. Text is simple English for A1-A2 learners.
    ========================================================================= */
-import { WORDS, LEVEL2_QUESTIONS, L3_PEOPLE, L3_PLACES, SETTINGS, learnSentence, practiceSentence, quizSentence } from '../content.js';
+import { Vector3 } from 'three';
+import { WORDS, LEVEL2_QUESTIONS, L3_PEOPLE, L3_PLACES, SETTINGS, cap, learnSentence, practiceSentence, quizSentence } from '../content.js';
 import { S, save, resetState, totalStars } from '../state.js';
 import { SFX } from '../audio/sfx.js';
 import { Voice } from '../audio/voice.js';
@@ -28,7 +29,7 @@ export function show(name, ...args) {
   FX.parts = [];   // drop old confetti
   anchors = []; anchorsEl.innerHTML = '';
   ui.innerHTML = '';
-  G.world.ambient = true; G.world.showParked(false); G.world.showBus(false);
+  G.world.setFree(false); G.world.setFleet(false); G.world.ambient = true; G.world.showParked(false); G.world.showBus(false);
   G.captain.quiet(); G.captain.react('idle');
   Screens[name](...args);
 }
@@ -59,8 +60,9 @@ function buildHud() {
   el('div', '', hudEl).id = 'hudMid';
   const snd = el('button', 'hbtn', hudEl); snd.id = 'soundBtn'; snd.setAttribute('aria-label', 'Sound effects on or off');
   onTap(snd, () => { SFX.setMuted(!S.muted); refreshHud(); toast(S.muted ? 'Sound effects off' : 'Sound effects on'); });
+  // Home: goes to the map, or (on the map) back to the title screen.
   const home = el('button', 'hbtn', hudEl, ICON.home); home.id = 'homeBtn'; home.setAttribute('aria-label', 'Map');
-  onTap(home, () => show('map'));
+  onTap(home, () => show(home.dataset.to || 'map'));
   FX.onCoin = () => { shownCoins = Math.min(S.coins, shownCoins + 1); refreshHud(true); SFX.coin(); };
 }
 let shownCoins = null;
@@ -72,10 +74,12 @@ function refreshHud(bump) {
   if (bump) replay($('coinChip'), 'bump');
   $('soundBtn').innerHTML = S.muted ? ICON.mute : ICON.sound;
 }
-function hud(visible, title = '', home = true) {
+// home: 'map' (default), 'title', or false to hide the button.
+function hud(visible, title = '', home = 'map') {
   hudEl.classList.toggle('hidden', !visible);
   $('hudTitle').textContent = title; $('hudMid').innerHTML = '';
-  $('homeBtn').style.display = home ? '' : 'none';
+  const hb = $('homeBtn'); hb.style.display = home ? '' : 'none';
+  hb.dataset.to = home || 'map'; hb.setAttribute('aria-label', home === 'title' ? 'Main screen' : 'Map');
   refreshHud();
 }
 function addCoin(fromEl) { S.coins++; save(); const [x, y] = centreOf(fromEl); FX.coin(x, y); }
@@ -192,7 +196,7 @@ Screens.name = () => {
    LEVEL MAP  (the bus drives between three bus stops)
    ========================================================================= */
 Screens.map = () => {
-  hud(true, 'Map', false);
+  hud(true, 'Map', 'title');
   const w = G.world;
   w.setShot('map');
   const cur = Math.min(2, S.lastStop || 0);
@@ -216,8 +220,72 @@ Screens.map = () => {
   });
   const tb = button(ui, 'Trophies', { color: 'sun', icon: ICON.trophy }, () => show('results'));
   place(tb, 28, 620);
+  const fr = button(ui, 'Free roam', { color: 'blue', icon: ICON.compass }, () => { if (!moving) show('roam'); });
+  place(fr, 266, 620);
   G.captain.place(1060, 452, 'top-r');
   G.captain.say(S.l2Done ? `Great work, ${esc(S.name)}!` : `Hi ${esc(S.name)}! Tap a bus stop.`);
+};
+
+/* =========================================================================
+   FREE ROAM  -  fly around the town, tap any vehicle to hear its name
+   ========================================================================= */
+Screens.roam = () => {
+  hud(true, 'Free roam');
+  const w = G.world;
+  w.setShot('roam'); w.setFleet(true);   // one of each vehicle, always moving
+  w.setFree(true);
+  const start = { pos: new Vector3(0, 46, 60), look: new Vector3(0, 0, 6) };
+  w.freeReset(start.pos, start.look);
+  if (!Array.isArray(S.roamFound)) S.roamFound = [];
+  const found = new Set(S.roamFound);
+  const bar = el('div', 'progress', $('hudMid'), '<i></i><span></span>');
+  const upd = () => { bar.querySelector('i').style.width = `calc(${100 * found.size / WORDS.length}% - 10px)`; bar.querySelector('span').textContent = `Vehicles found: ${found.size} / ${WORDS.length}`; };
+  upd();
+  Voice.preloadPack('level1');
+
+  // Found vehicles keep a small name label that travels with them.
+  const labelled = new Set();
+  const addLabel = key => {
+    if (labelled.has(key)) return; labelled.add(key);
+    const a = w.actors.find(x => x.key === key);
+    anchor(`${ICON.check}${esc(wordOf(key).word)}`, 'vlabel on', () => w.fleetAnchor(key), () => hear({ key, hop: () => { if (a) a.hop = 0; }, anchor: () => w.fleetAnchor(key) }));
+  };
+  found.forEach(addLabel);
+
+  let last = null;
+  function hear(it) {
+    const x = wordOf(it.key); last = x;
+    SFX.init(); it.hop();
+    Voice.say(learnSentence(x.word), { key: it.key });
+    // a name tag pops up over the vehicle for a moment
+    const t = token;
+    if (!labelled.has(it.key)) {
+      anchor(esc(x.word), 'vlabel on pop', it.anchor);
+      const rec = anchors[anchors.length - 1];
+      setTimeout(() => { if (t !== token) return; rec.e.remove(); anchors = anchors.filter(a => a !== rec); }, 2200);
+    }
+    if (!found.has(it.key)) {
+      found.add(it.key); S.roamFound = [...found]; save(); upd();
+      setTimeout(() => { if (t === token) addLabel(it.key); }, 2200);
+      if (found.size === WORDS.length) {
+        S.coins += 3; save(); SFX.win(); FX.rain(14); refreshHud();
+        G.captain.say('You found all 10 vehicles!', 'happy');
+      } else { SFX.coin(); G.captain.say(`<b>${esc(cap(x.word))}</b>! ${WORDS.length - found.size} more to find.`, 'happy'); }
+    }
+  }
+  pickHandler = (cx, cy) => { const it = w.pickAny(cx, cy); if (it) hear(it); };
+
+  // Right side: listen again, zoom, and back to the start view.
+  const col = el('div', 'col', ui); place(col, 1136, 150); col.style.cssText += ';gap:16px;align-items:center';
+  listenButtons(col, () => { if (!last) { G.captain.say('Tap a vehicle first!', 'confused'); return null; } return { text: learnSentence(last.word), key: last.key }; });
+  const zr = el('div', 'row', col); zr.style.gap = '10px';
+  const zi = button(zr, '', { color: 'light', size: 'icon', icon: ICON.plus }, () => w.freeZoom(0.7)); zi.setAttribute('aria-label', 'Zoom in');
+  const zo = button(zr, '', { color: 'light', size: 'icon', icon: ICON.minus }, () => w.freeZoom(1.4)); zo.setAttribute('aria-label', 'Zoom out');
+  const rs = button(col, '', { color: 'light', size: 'icon', icon: ICON.reset }, () => w.freeReset(start.pos, start.look)); rs.setAttribute('aria-label', 'Back to start view');
+  el('div', 'hint-pill', ui, 'Drag to look around · Pinch or scroll to zoom · Tap a vehicle').style.cssText = 'left:50%;bottom:22px;transform:translateX(-50%)';
+
+  G.captain.place(30, 452, 'top');
+  G.captain.say(found.size === WORDS.length ? 'Fly around and listen again!' : 'Fly around the town. Tap a vehicle to hear it!');
 };
 
 /* =========================================================================
